@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+    background-image: url("images/6409.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.linklar a {
+    width: 180px;
+    height: 100px; /* Bo'yini biroz mosladim, 100px tugma uchun juda katta */
+    
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    
+    /* 3D effektining asosi - pastki chegara va soya */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 5px solid rgba(255, 255, 255, 0.1); /* Tugmaning osti */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Tashqi soya */
+
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Matnni o'rtaga olish uchun */
+    gap: 10px;
+    transition: all 0.1s ease; /* Tezroq reaksiya qaytarishi uchun */
+    
+    position: relative;
+    top: 0;
+}
+
+.aloqalink a{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 180px;
+    height: 40px;
+    margin-top: 25px;
+}
+
+.aloqalink h1{
+    font-size: 30px;
+    color: aliceblue;
+}
+
+.aloqalink img{
+    width: 18px;
+    height: 18px;
+}
+
+.df{
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Tugma ustiga borganda */
+.linklar a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px); /* Biroz yuqoriga ko'tariladi */
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Tugma bosilganda (Haqiqiy 3D effekt shu yerda) */
+.linklar a:active {
+    top: 4px; /* Tugma pastga tushadi */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Pastki qalinlik yo'qoladi */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); /* Soya kamayadi */
+}
+
+a{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+
+a img{
+    width: 40px;
+    height: 40px;
+}
+.link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.linklar{
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    width: 450px;
+    height: 450px;
+    border: 3px solid rgb(73, 73, 73);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* --- MOBIL VERSIYA (Ekran 600px dan kichik bo'lganda) --- */
+@media (max-width: 600px) {
+    body {
+        /* Mobil uchun 9:16 formatdagi rasm manzili */
+        background-image: url("images/4b543ad41d863df064aa14b4fbb6de07.jpg"); 
+        background-attachment: scroll; /* Mobil brauzerlarda xatolik bermasligi uchun */
+    }
+
+    .linklar {
+        width: 90%;          /* Ekran kengligining 90% ini egallaydi */
+        height: auto;        /* Balandlik kontentga qarab o'zgaradi */
+        padding: 30px 10px;  /* Ichki masofa */
+        gap: 20px;           /* Tugmalar orasidagi masofa */
+        flex-direction: column; /* Tugmalarni ustun shakliga keltiradi */
+    }
+
+    .linklar a {
+        width: 80%;          /* Tugmalar kengroq bo'ladi */
+        height: 70px;  
+        flex-direction: row; 
+        justify-content: space-evenly;     /* Balandlik biroz kichrayadi */
+    }
+
+    .aloqalink {
+        width: 100%;
+        text-align: center;
+        margin: 20px 0 15px 0;
+    }
+
+    .aloqalink h1 {
+        font-size: 24px;     /* Sarlavha biroz kichrayadi */
+    }
+
+    .df {
+        flex-direction: row; /* Pastki 2 ta tugmani ham ustun qiladi */
+        align-items: center;
+        gap: 10px;
+
+    }
+
+    .aloqalink a {
+        width: 180px; 
+        height: 40px;       /* Pastki tugmalar kengligi o'zgarmas qoladi */
+        margin-top: 20px;
+    }
+}
